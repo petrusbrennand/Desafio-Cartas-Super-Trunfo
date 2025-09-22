@@ -1,0 +1,64 @@
+#include <stdio.h>
+
+// Definindo a estrutura da carta
+struct Carta {
+    char codigo[10];
+    long int populacao;
+    float area;
+    float pib;
+    int pontos_turisticos;
+};
+
+int main() {
+    struct Carta carta1, carta2;
+
+    // Leitura da carta 1
+    printf("Digite o código da Carta 1: ");
+    scanf("%s", carta1.codigo);
+
+    printf("Digite a população da Carta 1: ");
+    scanf("%ld", &carta1.populacao);
+
+    printf("Digite a área da Carta 1 (em km²): ");
+    scanf("%f", &carta1.area);
+
+    printf("Digite o PIB da Carta 1 (em bilhões): ");
+    scanf("%f", &carta1.pib);
+
+    printf("Digite a quantidade de pontos turísticos da Carta 1: ");
+    scanf("%d", &carta1.pontos_turisticos);
+
+    // Leitura da carta 2
+    printf("\nDigite o código da Carta 2: ");
+    scanf("%s", carta2.codigo);
+
+    printf("Digite a população da Carta 2: ");
+    scanf("%ld", &carta2.populacao);
+
+    printf("Digite a área da Carta 2 (em km²): ");
+    scanf("%f", &carta2.area);
+
+    printf("Digite o PIB da Carta 2 (em bilhões): ");
+    scanf("%f", &carta2.pib);
+
+    printf("Digite a quantidade de pontos turísticos da Carta 2: ");
+    scanf("%d", &carta2.pontos_turisticos);
+
+    // Exibição dos dados da Carta 1
+    printf("\n=== Dados da Carta 1 ===\n");
+    printf("Código: %s\n", carta1.codigo);
+    printf("População: %ld\n", carta1.populacao);
+    printf("Área: %.2f km²\n", carta1.area);
+    printf("PIB: %.2f bilhões\n", carta1.pib);
+    printf("Pontos turísticos: %d\n", carta1.pontos_turisticos);
+
+    // Exibição dos dados da Carta 2
+    printf("\n=== Dados da Carta 2 ===\n");
+    printf("Código: %s\n", carta2.codigo);
+    printf("População: %ld\n", carta2.populacao);
+    printf("Área: %.2f km²\n", carta2.area);
+    printf("PIB: %.2f bilhões\n", carta2.pib);
+    printf("Pontos turísticos: %d\n", carta2.pontos_turisticos);
+
+    return 0;
+}
